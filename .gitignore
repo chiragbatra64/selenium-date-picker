@@ -1,0 +1,13 @@
+/target/
+
+/test-output/
+
+\*.log
+
+\*.class
+
+.idea/
+
+\*.iml
+
+.vscode/
